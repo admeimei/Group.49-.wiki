@@ -12,15 +12,21 @@ Our disscussions and write-up throughout the project can be found in the team re
 The team repo team repo  
 # User acceptance tests
 [user acceptance tests](https://github.com/admeimei/Group.49-/blob/main/User%20Acceptance%20Tests.xlsx)
-# Interation
-[Interation](https://github.com/admeimei/Group.49-/blob/main/1git.docx)
-[Interation](https://github.com/admeimei/Group.49-/blob/main/interation2.docx)
-[Interation](https://github.com/admeimei/Group.49-/blob/main/interation3.docx)
+# Meeting report
+[Meeting report](https://github.com/admeimei/Group.49-/blob/main/1git.docx)
+[Meeting report](https://github.com/admeimei/Group.49-/blob/main/interation2.docx)
+[IMeeting report](https://github.com/admeimei/Group.49-/blob/main/interation3.docx)
 # Risk_register
-https://github.com/admeimei/Group.49-/blob/main/risk_register%2007%20(1).docx
+[Risk_register](https://github.com/admeimei/Group.49-/blob/main/risk_register%2007%20(1).docx)
 # Agile gantt chart
 [agile gantt chart](https://github.com/admeimei/Group.49-/blob/main/Agile%20Gantt%20chart.xlsx)
 # Personal template
 [personal template](https://github.com/admeimei/Group.49-/blob/main/Agile%20Gantt%20chart.xlsx)
 # Resourse needs for our project
 [Resourse needs for our project](https://github.com/admeimei/Group.49-/blob/main/interation2.week3.htm)
+# Complete practical project for feedback
+[Complete practical project for feedback](https://zyu.eit.ac.nz/course/view.php?id=14&section=10)
+# Timups
+[Timups](https://bdthxx.github.io/intergrate/)
+# Stackedit
+[Stackedit](https://github.com/admeimei/Group.49-/blob/main/Stackedit.html)
