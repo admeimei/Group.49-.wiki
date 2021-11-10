@@ -22,4 +22,5 @@ https://github.com/admeimei/Group.49-/blob/main/risk_register%2007%20(1).docx
 [agile gantt chart](https://github.com/admeimei/Group.49-/blob/main/Agile%20Gantt%20chart.xlsx)
 # Personal template
 [personal template](https://github.com/admeimei/Group.49-/blob/main/Agile%20Gantt%20chart.xlsx)
-# [Resourse needs for our project](https://github.com/admeimei/Group.49-/blob/main/interation2.week3.htm)
+# Resourse needs for our project
+[Resourse needs for our project](https://github.com/admeimei/Group.49-/blob/main/interation2.week3.htm)
