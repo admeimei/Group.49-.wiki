@@ -1,5 +1,5 @@
 #Introduction
-This is our agile project.The four members of our group helped and learned from each other and finished the project together.
+ This is our agile project.The four members of our group helped and learned from each other and finished the project together.
    1.Cathie(Yanxi Chen)
    2.Shirley(Shuyi Yuan）
    3.Allen（Han Lu）
