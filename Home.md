@@ -23,7 +23,7 @@ The team repo team repo
 # Personal template
 [personal template](https://github.com/admeimei/Group.49-/blob/main/Agile%20Gantt%20chart.xlsx)
 # Resourse needs for our project
-[Resourse needs for our project](https://github.com/admeimei/Group.49-/blob/main/interation2.week3.htm)
+[Resourse needs for our project](https://sm.ms/image/msGZRV4HguJdWFe)
 # Complete practical project for feedback
 [Complete practical project for feedback](https://zyu.eit.ac.nz/course/view.php?id=14&section=10)
 # Timups
