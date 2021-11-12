@@ -29,4 +29,4 @@ The team repo team repo
 # Timups
 [Timups](https://bdthxx.github.io/intergrate/)
 # Stakeholder register
-[Stakeholder register](https://github.com/admeimei/Group.49-/blob/main/Stackedit.html)
+[Stakeholder register](https://sm.ms/image/2JbtCVELNpOIT5D)
