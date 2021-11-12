@@ -19,7 +19,7 @@ The team repo team repo
 # Risk_register
 [Risk_register](https://github.com/admeimei/Group.49-/blob/main/risk_register%2007%20(1).docx)
 # Agile gantt chart
-[agile gantt chart](https://github.com/admeimei/Group.49-/blob/main/Agile%20Gantt%20chart.xlsx)
+[agile gantt chart](https://github.com/admeimei/Group.49-/blob/main/Agile%20Gantt%20chart(2).xlsx)
 # Personal template
 [personal template](https://github.com/admeimei/Group.49-/blob/main/Agile%20Gantt%20chart.xlsx)
 # Resourse needs for our project
