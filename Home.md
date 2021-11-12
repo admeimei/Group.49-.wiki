@@ -28,5 +28,5 @@ The team repo team repo
 [Complete practical project for feedback](https://zyu.eit.ac.nz/course/view.php?id=14&section=10)
 # Timups
 [Timups](https://bdthxx.github.io/intergrate/)
-# Stackedit
-[Stackedit](https://github.com/admeimei/Group.49-/blob/main/Stackedit.html)
+# Stakeholder register
+[Stakeholder register](https://github.com/admeimei/Group.49-/blob/main/Stackedit.html)
